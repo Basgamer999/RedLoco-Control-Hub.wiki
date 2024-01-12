@@ -42,7 +42,7 @@ Set the brake of the locomotive. Accepts a value between 0 and 1.
 ### api.setTrainBrake(id, value)
 Set the Train brake of the locomotive. Accepts a value between 0 and 1.
 ***
-### api.setIndepentBrake(id, value)
+### api.setIndependentBrake(id, value)
 Set the Indepent brake of the entire train. Accepts a value between 0 and 1.
 ***
 ### api.horn(id)
