@@ -13,7 +13,7 @@ Step 4. Run the program every program will be put in his own folder under home. 
 
 Step 5. Make sure your loco and Redstone clients are running before you start the server, then press enter when all locomotives and Redstone controllers showed up.
 
-# Options
+## Options
 
 Port: The port that gets opened on the wireless network for communication. This port has to be the same for the entire network to allow communication between all computers.
 
