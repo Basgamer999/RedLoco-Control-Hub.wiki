@@ -1,4 +1,4 @@
-# Welcome to the backend-train-control wiki!
+# Welcome to the RedLoco Control Hub wiki!
 # Installation
 [Here](https://github.com/Basgamer999/backend-train-control/wiki/Installation) you can view the installation script explanation.
 # API usage
